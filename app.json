@@ -1,11 +1,16 @@
 {
   "expo": {
-    "name": "prova",
-    "slug": "prova",
+    "name": "Bolso",
+    "slug": "bolso",
     "version": "1.0.0",
+    "scheme": "bolso",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    },
     "ios": {
       "supportsTablet": true
     },
